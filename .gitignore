@@ -1,0 +1,4 @@
+model/leaf80_best_convnext_small.pth
+__pycache__/
+*.pyc
+.env
